@@ -1,0 +1,36 @@
+:root{
+    --primary-color: #403e3f;
+    --secondary-color: #ffffff;
+    --font-family: "Average Sans", sans-serif;
+    --space: 25px;
+}
+
+body{
+    font-family: var(--font-family);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    margin: 0;
+    padding: 0;
+}
+
+main{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--space);
+    height: calc(100vh - 2 * var(--space));
+}
+h1{
+    font-size: 4.5rem;
+    margin-bottom: var(--space);
+}
+#gallery{
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space);
+    padding: var(--space);
+}
+#gallery img{
+    max-width: calc(25% - var(--space));
+}
