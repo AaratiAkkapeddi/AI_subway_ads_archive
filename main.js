@@ -628,5 +628,11 @@ let h1 = document.querySelector("h1");
 let rm;
 rm = RiTa.markov(2);
 rm.addText(markovCorpus);
-sentences = rm.generate({ numSentences: 1 });
-h1.innerHTML = sentences
+
+function generateText(){
+    sentences = rm.generate({ numSentences: 1 });
+    h1.innerHTML = sentences
+}
+generateText();
+
+h1.addEventListener("click",generateText);
